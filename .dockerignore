@@ -1,0 +1,10 @@
+frontend/
+.git/
+.github/
+*.md
+.env
+venv/
+__pycache__/
+*.pyc
+.next/
+node_modules/

@@ -1,0 +1,130 @@
+[
+  {
+    "name": "TechCrunch AI",
+    "slug": "techcrunch-ai",
+    "url": "https://techcrunch.com/category/artificial-intelligence/",
+    "rss_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "The Verge AI",
+    "slug": "verge-ai",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "rss_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "VentureBeat AI",
+    "slug": "venturebeat-ai",
+    "url": "https://venturebeat.com/category/ai/",
+    "rss_url": "https://venturebeat.com/category/ai/feed/",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "MIT Technology Review",
+    "slug": "mit-tech-review",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "rss_url": "https://www.technologyreview.com/feed/",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "Ars Technica AI",
+    "slug": "ars-ai",
+    "url": "https://arstechnica.com/ai/",
+    "rss_url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "OpenAI News",
+    "slug": "openai-news",
+    "url": "https://openai.com/news",
+    "rss_url": "https://openai.com/news/rss.xml",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "Anthropic News",
+    "slug": "anthropic-news",
+    "url": "https://www.anthropic.com/news",
+    "rss_url": null,
+    "tier": 1,
+    "scrape_method": "html"
+  },
+  {
+    "name": "Google AI Blog",
+    "slug": "google-ai-blog",
+    "url": "https://blog.google/technology/ai/",
+    "rss_url": "https://blog.google/technology/ai/rss/",
+    "tier": 1,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "Meta AI Blog",
+    "slug": "meta-ai-blog",
+    "url": "https://ai.meta.com/blog/",
+    "rss_url": null,
+    "tier": 2,
+    "scrape_method": "html"
+  },
+  {
+    "name": "Hacker News AI",
+    "slug": "hacker-news-ai",
+    "url": "https://news.ycombinator.com/",
+    "rss_url": null,
+    "tier": 2,
+    "scrape_method": "hn_api"
+  },
+  {
+    "name": "Import AI",
+    "slug": "import-ai",
+    "url": "https://importai.substack.com/",
+    "rss_url": "https://importai.substack.com/feed",
+    "tier": 2,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "The Batch",
+    "slug": "the-batch",
+    "url": "https://www.deeplearning.ai/the-batch/",
+    "rss_url": null,
+    "tier": 2,
+    "scrape_method": "html"
+  },
+  {
+    "name": "Ben's Bites",
+    "slug": "bens-bites",
+    "url": "https://www.bensbites.com/",
+    "rss_url": "https://www.bensbites.com/feed",
+    "tier": 2,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "Healthcare IT News",
+    "slug": "healthcare-it-news",
+    "url": "https://www.healthcareitnews.com/",
+    "rss_url": "https://www.healthcareitnews.com/feed",
+    "tier": 3,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "EdSurge",
+    "slug": "edsurge",
+    "url": "https://www.edsurge.com/",
+    "rss_url": "https://www.edsurge.com/articles_rss",
+    "tier": 3,
+    "scrape_method": "rss"
+  },
+  {
+    "name": "MedTech Dive",
+    "slug": "medtech-dive",
+    "url": "https://www.medtechdive.com/",
+    "rss_url": "https://www.medtechdive.com/feeds/news/",
+    "tier": 3,
+    "scrape_method": "rss"
+  }
+]

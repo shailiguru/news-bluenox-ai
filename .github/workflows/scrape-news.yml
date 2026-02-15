@@ -1,0 +1,59 @@
+name: News Scrape (3x Daily)
+
+on:
+  schedule:
+    # 6:00 AM PST = 14:00 UTC
+    - cron: "0 14 * * *"
+    # 12:00 PM PST = 20:00 UTC
+    - cron: "0 20 * * *"
+    # 6:00 PM PST = 02:00 UTC (next day)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache pip packages
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('backend/requirements.txt') }}
+          restore-keys: |
+            ${{ runner.os }}-pip-
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r backend/requirements.txt
+
+      - name: Download database artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: news-database
+          path: backend/data/
+        continue-on-error: true
+
+      - name: Run scraper + summarizer
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: |
+          python -m backend.services.scheduler
+
+      - name: Upload database artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-database
+          path: backend/data/news.db
+          retention-days: 90
+          overwrite: true
